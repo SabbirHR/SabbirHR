@@ -36,22 +36,22 @@ CI/CD, and the production troubleshooting that comes after release.
 composer require sabbirhr/larashield
 ```
 
-Most of my commits live in private repositories, so the cards below include
-private contribution counts, not only this profile's public history.
-
 ### Git activity
 
+Contribution totals below include private work, not only this profile's public
+history.
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SabbirHR&show_icons=true&hide_border=true&hide_title=true&count_private=true&include_all_commits=true" alt="GitHub stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SabbirHR&layout=compact&hide_border=true&count_private=true&langs_count=8" alt="Most used languages" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SabbirHR&theme=github" alt="Contribution summary: total contributions, public repos, years on GitHub" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SabbirHR&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20activity" alt="Contribution activity graph" width="100%" />
+  <img src="https://ghchart.rshah.org/0e75b6/SabbirHR" alt="Contribution calendar for the last year" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SabbirHR&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Contribution streak" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SabbirHR&layout=compact&hide_border=true&count_private=true&langs_count=8" alt="Most used languages" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SabbirHR&theme=github" alt="Most used languages by commit" height="170" />
 </p>
 
 ### Contact
