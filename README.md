@@ -19,12 +19,12 @@ CI/CD, and the production troubleshooting that comes after release.
 
 ### Focus
 
-| Area | What I work with |
+| Area | Scope |
 | --- | --- |
-| Backend | PHP 8, Laravel, Node.js, Express, REST APIs, PHPUnit |
-| Data | MySQL schema and index design, Redis caching, query tuning |
-| Delivery | Docker, GitHub Actions, Nginx, Linux, AWS, DigitalOcean |
-| Practice | Modular packages and modules, guards and policies, regression tests |
+| API engineering | REST API design, versioning and request validation in PHP 8 and Laravel; Express services in Node.js; PHPUnit coverage for critical paths |
+| Data and performance | MySQL schema, index and query design; Redis caching; query profiling and slow-endpoint reduction |
+| Delivery | Docker images and Compose environments; GitHub Actions pipelines; Nginx and Linux on AWS and DigitalOcean |
+| Architecture | Composer packages and Laravel modules; policy and guard based access control; migration-safe schema changes |
 
 ### Public work
 
