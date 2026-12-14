@@ -41,7 +41,8 @@ there.
   installer that adds its columns to an existing `users` table instead of
   replacing it.
 - **Result:** published on Packagist, installs on Laravel 12 and 13, exposes 21
-  API routes, five tagged releases from `v1.0.0` to `v1.3.1`.
+  API routes, six tagged releases from `v1.0.0` to `v1.4.0`, with a PHPUnit
+  suite covering discovery, the guarded `users` migration and the auth flow.
 
 **[response-builder](https://github.com/SabbirHR/response-builder)** &mdash; consistent API responses for Laravel
 
