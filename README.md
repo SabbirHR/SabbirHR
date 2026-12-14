@@ -17,6 +17,10 @@ I build and operate backend services and the infrastructure behind them. My
 work covers API design, database and cache performance, containerised delivery,
 CI/CD, and the production troubleshooting that comes after release.
 
+Where code is public I ship it with tests and a CI matrix, and I keep schema
+changes additive, so installing a package never destroys data that is already
+there.
+
 ### Focus
 
 | Area | Scope |
@@ -26,14 +30,38 @@ CI/CD, and the production troubleshooting that comes after release.
 | Delivery | Docker images and Compose environments; GitHub Actions pipelines; Nginx and Linux on AWS and DigitalOcean |
 | Architecture | Composer packages and Laravel modules; policy and guard based access control; migration-safe schema changes |
 
+### Selected work
+
+**[larashield](https://github.com/SabbirHR/larashield)** &mdash; authentication and access control for Laravel
+
+- **Problem:** every Laravel application rewrites the same register, login, role,
+  policy and response-formatting code.
+- **Approach:** one installable package &mdash; Sanctum tokens, spatie permissions
+  with permission groups, auto-registered policies, audit logging, and an
+  installer that adds its columns to an existing `users` table instead of
+  replacing it.
+- **Result:** published on Packagist, installs on Laravel 12 and 13, exposes 21
+  API routes, five tagged releases from `v1.0.0` to `v1.3.1`.
+
+**[response-builder](https://github.com/SabbirHR/response-builder)** &mdash; consistent API responses for Laravel
+
+- **Problem:** every index endpoint repeats filtering, sorting, pagination and
+  response envelope code.
+- **Approach:** a single `ResourceService` with fluent setters, Spatie query
+  filters, fuzzy search, date ranges and one JSON shape, backed by PHPUnit tests.
+- **Result:** on Packagist as `v1.0.1`, with CI running five jobs across
+  PHP 8.2&ndash;8.4 and Laravel 12 and 13.
+
 ### Public work
 
 | Repository | Description | Stack |
 | --- | --- | --- |
-| [larashield](https://github.com/SabbirHR/larashield) | Laravel package for user, role and permission management: authentication, guards, policies, and a standard API response builder. Published on Packagist. | PHP, Laravel |
+| [larashield](https://github.com/SabbirHR/larashield) | Authentication, roles and permissions for Laravel: Sanctum tokens, policies, audit log and a standard API response envelope. Published on Packagist. | PHP, Laravel |
+| [response-builder](https://github.com/SabbirHR/response-builder) | Laravel API resource service: filtering, sorting, fuzzy search, date ranges and a consistent JSON response envelope. Published on Packagist. | PHP, Laravel |
 
 ```bash
 composer require sabbirhr/larashield
+composer require sabbirhr/response-builder
 ```
 
 ### Git activity
@@ -51,7 +79,6 @@ history.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SabbirHR&layout=compact&hide_border=true&count_private=true&langs_count=8" alt="Most used languages" height="170" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SabbirHR&theme=github" alt="Most used languages by commit" height="170" />
 </p>
 
 ### Contact
